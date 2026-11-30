@@ -26,8 +26,3 @@ UnShort monitors window content changes exclusively inside the official YouTube 
 4. Open **UnShort**, tap **Grant Accessibility Permission**, find **UnShort** under *Downloaded Apps*, and enable the service.
 5. *(Recommended)* Set UnShort's battery usage to **Unrestricted** in system settings so the OS does not kill the service in the background.
 
-## 🏗️ Building from Source
-
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/YOUR_USERNAME/unshort-android.git](https://github.com/YOUR_USERNAME/unshort-android.git)
