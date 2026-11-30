@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">UnShort</string>
+    <string name="accessibility_service_description">Detects and automatically exits YouTube Shorts views to keep you focused.</string>
+</resources>
